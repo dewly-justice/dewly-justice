@@ -15,13 +15,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dewly-justice&theme=dark&hide_border=true&background=00000000" />
     <img width="49%" src="https://streak-stats.demolab.com/?user=dewly-justice&hide_border=true&background=00000000" />
   </picture>
-  <img width="49%" src="./metrics/habits.svg" />
+  <img width="49%" src="./metrics/languages-followup.svg" />
 </p>
 
-<p align="center">
-  <img width="49%" src="./metrics/languages-followup.svg" />
-  <img width="49%" src="./metrics/achievements.svg" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
