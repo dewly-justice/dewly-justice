@@ -103,8 +103,8 @@ const kv = (k, v, width, c) => {
 };
 
 const THEMES = {
-  dark: { bg: "#0d1117", border: "#30363d", text: "#c9d1d9", key: "#ffa657", value: "#a5d6ff", dots: "#3d444d", logo: "#ffa657", shadow: "#6e3b0f", title: "#e6edf3" },
-  light: { bg: "#f6f8fa", border: "#d0d7de", text: "#24292f", key: "#953800", value: "#0a3069", dots: "#c2cfde", logo: "#bc4c00", shadow: "#ffd8b5", title: "#1f2328" },
+  dark: { bg: "#0d1117", border: "#30363d", text: "#c9d1d9", key: "#ffa657", value: "#a5d6ff", dots: "#3d444d", logo: "#e6edf3", shadow: "#3d444d", title: "#e6edf3" },
+  light: { bg: "#f6f8fa", border: "#d0d7de", text: "#24292f", key: "#953800", value: "#0a3069", dots: "#c2cfde", logo: "#1f2328", shadow: "#c2cfde", title: "#1f2328" },
 };
 
 const FS = 14, LH = 21, CW = 8.43, PADX = 32, PADY = 38;
