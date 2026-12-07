@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=L%C3%AA%20C%C3%B4ng%20L%C3%BD&fontSize=52&fontAlignY=38&desc=Building%20Dewly%20%C2%B7%20Da%20Nang&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:14b8a6&fontColor=ffffff&height=200&section=header&text=L%C3%AA%20C%C3%B4ng%20L%C3%BD&fontSize=52&fontAlignY=38&desc=Building%20Dewly%20%C2%B7%20Da%20Nang&descAlignY=58&animation=fadeIn" />
 
 <p align="center">
   <a href="https://github.com/dewly-ai"><img src="https://img.shields.io/badge/Dewly-engineer-0f766e?style=flat-square" /></a>
